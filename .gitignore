@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.eml
+*.pcap
+*.pcapng
+*.har
+04-guvenli-dosya-yukleme/uploads/
